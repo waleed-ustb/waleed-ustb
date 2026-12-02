@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Waleed Khan! 👋
 
-<!--
-**waleed-ustb/waleed-ustb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Data Science Student
 
-Here are some ideas to get you started:
+I'm a Data Science student passionate about transforming raw data into meaningful insights through data analysis, visualization, and business intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- **Power BI:** Interactive dashboards and data visualization.
+- **Microsoft Excel:** Data analysis and reporting.
+- **Python:** Data analysis and programming.
+- **MySQL:** Database management and SQL queries.
+
+### 📊 Featured Projects
+- **Sub Store Order Report:** Power BI dashboard for order analysis.
+- **Income and Expense Dashboard:** Financial data analysis using Power BI.
+- **BI Sample Data Report:** Interactive business intelligence dashboard.
+
+### 🎯 Career Goals
+- Improve my Data Analytics skills.
+- Build real-world data analytics projects.
+- Gain practical experience through internships and freelancing.
+- Help businesses make data-driven decisions.
+
+### 📫 Connect With Me
+- **GitHub:** https://github.com/waleed-ustb
+- **LinkedIn:** Add your LinkedIn profile link here.
+
+---
+
+⭐ Always Learning | Always Building | Turning Data into Insights
