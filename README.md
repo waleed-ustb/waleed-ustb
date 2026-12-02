@@ -23,7 +23,7 @@ I'm a Data Science student passionate about transforming raw data into meaningfu
 
 ### 📫 Connect With Me
 - **GitHub:** https://github.com/waleed-ustb
-- **LinkedIn:** linkedin.com/in/waleed-khan-510911393
+- **LinkedIn:** https://linkedin.com/in/waleed-khan-510911393
 
 ---
 
